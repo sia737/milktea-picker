@@ -1,0 +1,12 @@
+{
+  "name": "milktea-picker",
+  "version": "1.2.3",
+  "private": true,
+  "description": "奶茶选择器：条件推荐 + 盲盒 + 奶茶人格测试。同时可用作 VanorOS 应用与独立网页版。",
+  "scripts": {
+    "build": "node scripts/build-web.mjs"
+  },
+  "devDependencies": {
+    "@vue/compiler-dom": "3.5.35"
+  }
+}
